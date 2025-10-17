@@ -5,7 +5,7 @@
 🧠 Interesado en arquitectura de computadoras, IA y software de alto rendimiento.
 
 🚀 Actualmente trabajando en proyectos académicos de la UNSL.  
-📫 Cómo contactarme: brunoboriosi@gmail.com  
+📫 Cómo contactarme: bboriosipatafio@gmail.com  
 ** Ubicación: ** San Luis, Argentina. 
 
 
